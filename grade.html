@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Grade Form</title>
+</head>
+<body>
+
+    <h2>Student Grade Form</h2>
+<h2>Yaphet Yoseph  </h2><br>
+<i>ATE/2043/16</i><br><br>
+
+
+    <form>
+        Student Name:
+        <input type="text" id="name">
+        <br><br>
+
+        Physics:<br>
+        <input type="number" id="physics">
+        <br><br>
+
+        Math:<br>
+        <input type="number" id="math">
+        <br><br>
+
+        Biology:<br>
+        <input type="number" id="biology">
+        <br><br>
+
+        Chemistry:<br>
+        <input type="number" id="chemistry">
+        <br><br>
+
+        <button type="button" onclick="checkGrade()">Submit</button>
+    </form>
+
+    
+
+    <script>
+
+        function checkGrade() {
+
+            var name = document.getElementById("name").value;
+            var physics = Number(document.getElementById("physics").value);
+            var math = Number(document.getElementById("math").value);
+            var biology = Number(document.getElementById("biology").value);
+            var chemistry = Number(document.getElementById("chemistry").value);
+
+            var result = "";
+
+            if (physics > 80) {
+                result += "Physics: Great<br>";
+            }
+            else if (physics >= 60) {
+                result += "Physics: Good<br>";
+            }
+            else if (physics < 30) {
+                result += "Physics: Very Bad<br>";
+            }
+            else {
+                result += "Physics: Bad<br>";
+            }
+
+            if (math > 80) {
+                result += "Math: Great<br>";
+            }
+            else if (math >= 60) {
+                result += "Math: Good<br>";
+            }
+            else if (math < 30) {
+                result += "Math: Very Bad<br>";
+            }
+            else {
+                result += "Math: Bad<br>";
+            }
+
+            if (biology > 80) {
+                result += "Biology: Great<br>";
+            }
+            else if (biology >= 60) {
+                result += "Biology: Good<br>";
+            }
+            else if (biology < 30) {
+                result += "Biology: Very Bad<br>";
+            }
+            else {
+                result += "Biology: Bad<br>";
+            }
+
+            if (chemistry > 80) {
+                result += "Chemistry: Great<br>";
+            }
+            else if (chemistry >= 60) {
+                result += "Chemistry: Good<br>";
+            }
+            else if (chemistry < 30) {
+                result += "Chemistry: Very Bad<br>";
+            }
+            else {
+                result += "Chemistry: Bad<br>";
+            }
+
+            document.getElementById("result").innerHTML =
+                "Student Name: " + name + "<br><br>" + result;
+
+        }
+
+    </script>
+<h3 id="result"></h3>
+</body>
+</html>
